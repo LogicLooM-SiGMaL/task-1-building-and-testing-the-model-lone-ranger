@@ -103,6 +103,6 @@ test_df["hazard"] = hazard_encoder.inverse_transform(test_preds[:, 0])
 test_df["product"] = product_encoder.inverse_transform(test_preds[:, 1])
 
 # Prepare submission
-submission_df = test_df[["ID", "hazard", "product"]]
+submission_df = test_df[["ID", "hazard"]]
 submission_df.to_csv("final_submission.csv", index=False)
 print("✅ Final submission file saved as 'final_submission.csv'")
